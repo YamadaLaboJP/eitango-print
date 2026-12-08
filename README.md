@@ -1,6 +1,6 @@
 # えいたんごれんしゅう
 
-小学3年生向けの、A4印刷用・英単語練習プリントを作る静的Webアプリです。ジャンルを選ぶと印刷プレビューが開き、ブラウザからそのまま印刷できます。
+A4印刷用・英単語練習プリントを作る静的Webアプリです。ジャンルを選ぶと印刷プレビューが開き、ブラウザからそのまま印刷できます。
 
 公開URL: https://yamadalabojp.github.io/eitango-print/
 
@@ -47,7 +47,3 @@ data/words.json  単語データ（唯一のデータ源）
 `data/words.json` は `{ genre, words: [{ en, ja, image }] }` の配列です。ジャンルは Fruits / Vegetables / Animals / Food / Colors / Emotion の6つです。
 
 `image` はいらすとやの画像URL（`blogger.googleusercontent.com`）です。表示時にそのURLを読み込むだけで、画像ファイルはこのリポジトリに置いていません。公開リポジトリへの再配布を避けるため、画像をダウンロードしてコミットしないでください。
-
-## GitHub Pages
-
-Settings → Pages → Build and deployment で、Branch を `main`、Folder を `/ (root)` にします。ルートの `.nojekyll` により、Jekyll を通さずそのまま公開されます。反映まで1〜2分かかることがあります。
